@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flower Frequency</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">FLOWER FREQUENCY</a>
+        <span> A CHROMA FLOWER PROJECT</span>
+        <span class="network-status">NETWORK ONLINE</span>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <p class="eyebrow">CHROMA FLOWER BROADCASTING NETWORK</p>
+            <h1>Always on.<br>Always transmitting.</h1>
+            <p>Independent channels. Continuous broadcasting.</p>
+        </section>
+
+        <section class="broadcast">
+
+            <div class="section-heading">
+                <h2>NOW BROADCASTING</h2>
+                <span id="clock">00:00:00</span>
+            </div>
+
+            <div class="player-container">
+
+                <video id="video-player" controls autoplay playsinline></video>
+
+                <div id="player-placeholder">
+                    <span>FF.</span>
+                    <p>SELECT A CHANNEL TO START WATCHING</p>
+                </div>
+
+                <span class="live-indicator">● LIVE</span>
+
+            </div>
+
+            <div class="channel-information">
+                <div>
+                    <p class="eyebrow">CURRENT CHANNEL</p>
+                    <h2 id="current-channel">No channel selected</h2>
+                    <p id="channel-description">Choose a channel below.</p>
+                </div>
+
+                <button id="reconnect-button">RECONNECT ↻</button>
+            </div>
+
+        </section>
+
+        <section class="channels">
+
+            <div class="section-heading">
+                <h2>CHANNELS</h2>
+                <span>24/7 BROADCASTING</span>
+            </div>
+
+            <div class="channel-grid">
+
+                <button class="channel-card" data-channel="001">
+                    <span class="channel-number">001</span>
+                    <h3>Flower Television</h3>
+                    <p>Independent visual broadcasting.</p>
+                    <span class="watch-label">WATCH CHANNEL ↗</span>
+                </button>
+
+                <button class="channel-card" data-channel="002">
+                    <span class="channel-number">002</span>
+                    <h3>Flower Ambient</h3>
+                    <p>Ambient visuals and atmosphere.</p>
+                    <span class="watch-label">WATCH CHANNEL ↗</span>
+                </button>
+
+                <button class="channel-card" data-channel="003">
+                    <span class="channel-number">003</span>
+                    <h3>Flower Electronic</h3>
+                    <p>Electronic music and visuals.</p>
+                    <span class="watch-label">WATCH CHANNEL ↗</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="schedule">
+            <div class="section-heading">
+                <h2>PROGRAMMING</h2>
+                <span>DAILY SCHEDULE</span>
+            </div>
+
+            <div class="schedule-item">
+                <span>00:00 — 06:00</span>
+                <p>Night Transmission</p>
+            </div>
+
+            <div class="schedule-item">
+                <span>06:00 — 12:00</span>
+                <p>Morning Broadcast</p>
+            </div>
+
+            <div class="schedule-item">
+                <span>12:00 — 18:00</span>
+                <p>Afternoon Session</p>
+            </div>
+
+            <div class="schedule-item">
+                <span>18:00 — 00:00</span>
+                <p>Evening Transmission</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FLOWER FREQUENCY © 2026</p>
+        <p>PART OF THE CHROMA FLOWER ECOSYSTEM</p>
+    </footer>
+
+    <script src="js/player.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
